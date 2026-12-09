@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hà Nội – Thủ đô ngàn năm văn hiến</title>
+  <meta name="description" content="Hà Nội – thủ đô ngàn năm văn hiến: lịch sử Thăng Long, di sản UNESCO, di tích tiêu biểu và đặc sản ẩm thực." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand">
+        <span class="brand__seal">河</span>
+        <span class="brand__text">Hà Nội</span>
+      </a>
+      <button class="nav__toggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#lich-su">Lịch sử</a>
+        <a href="#unesco">Di sản UNESCO</a>
+        <a href="#di-tich">Di tích</a>
+        <a href="#phi-vat-the">Phi vật thể</a>
+        <a href="#dac-san">Đặc sản</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero__pattern" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">Thăng Long · Đông Đô · Hà Nội</p>
+        <h1>Thủ đô <em>ngàn năm</em><br />văn hiến</h1>
+        <p class="hero__lead">
+          Trung tâm chính trị, văn hóa, giáo dục của Việt Nam — nơi bề dày lịch sử Thăng Long
+          giao thoa cùng nhịp sống đô thị hiện đại. Nằm giữa đồng bằng sông Hồng, thành phố có
+          khí hậu nhiệt đới gió mùa bốn mùa rõ rệt, đẹp nhất vào <strong>mùa thu</strong> và <strong>mùa xuân</strong>.
+        </p>
+        <div class="hero__cta">
+          <a href="#lich-su" class="btn btn--primary">Khám phá lịch sử</a>
+          <a href="#dac-san" class="btn btn--ghost">Thưởng thức đặc sản</a>
+        </div>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <svg viewBox="0 0 320 340" class="khue-van-cac">
+          <defs>
+            <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f3d58a" />
+              <stop offset="100%" stop-color="#c8a04a" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle cx="160" cy="150" r="150" fill="url(#sun)" opacity=".55" />
+          <!-- mái trên -->
+          <path d="M70 92 Q160 70 250 92 L262 82 L250 100 Q160 84 70 100 L58 82 Z" fill="currentColor" />
+          <rect x="150" y="56" width="20" height="18" rx="3" fill="currentColor" />
+          <!-- lầu gác -->
+          <rect x="92" y="100" width="136" height="74" fill="currentColor" opacity=".9" />
+          <circle cx="160" cy="137" r="26" fill="#f6efe3" />
+          <g stroke="currentColor" stroke-width="3">
+            <line x1="160" y1="111" x2="160" y2="163" />
+            <line x1="134" y1="137" x2="186" y2="137" />
+            <line x1="142" y1="119" x2="178" y2="155" />
+            <line x1="178" y1="119" x2="142" y2="155" />
+          </g>
+          <!-- mái dưới -->
+          <path d="M44 182 Q160 158 276 182 L292 170 L276 192 Q160 172 44 192 L28 170 Z" fill="currentColor" />
+          <!-- trụ đế -->
+          <rect x="60" y="192" width="200" height="16" fill="currentColor" opacity=".85" />
+          <g fill="currentColor">
+            <rect x="64" y="208" width="44" height="100" />
+            <rect x="138" y="208" width="44" height="100" />
+            <rect x="212" y="208" width="44" height="100" />
+          </g>
+          <rect x="40" y="308" width="240" height="14" rx="2" fill="currentColor" />
+          <line x1="10" y1="330" x2="310" y2="330" stroke="currentColor" stroke-width="2" opacity=".4" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="container stats">
+      <div class="stat"><span class="stat__num" data-count="1010">1010</span><span class="stat__label">Năm dời đô về Thăng Long</span></div>
+      <div class="stat"><span class="stat__num" data-count="1831">1831</span><span class="stat__label">Chính thức mang tên Hà Nội</span></div>
+      <div class="stat"><span class="stat__num" data-count="82">82</span><span class="stat__label">Bia tiến sĩ – di sản tư liệu thế giới</span></div>
+      <div class="stat"><span class="stat__num" data-count="65">65</span><span class="stat__label">Di sản phi vật thể quốc gia</span></div>
+    </div>
+  </section>
+
+  <!-- ========== LỊCH SỬ ========== -->
+  <section class="section" id="lich-su">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Chương I</p>
+        <h2>Lịch sử và bản sắc</h2>
+      </header>
+
+      <ol class="timeline reveal">
+        <li><span class="timeline__year">1010</span><span class="timeline__name">Thăng Long</span><span class="timeline__note">Vua Lý Thái Tổ dời đô</span></li>
+        <li><span class="timeline__year">·</span><span class="timeline__name">Đông Đô</span></li>
+        <li><span class="timeline__year">·</span><span class="timeline__name">Đông Kinh</span></li>
+        <li><span class="timeline__year">·</span><span class="timeline__name">Bắc Thành</span></li>
+        <li class="is-now"><span class="timeline__year">1831</span><span class="timeline__name">Hà Nội</span><span class="timeline__note">Tên gọi đến ngày nay</span></li>
+      </ol>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <span class="card__icon">壹</span>
+          <h3>Dấu mốc ngàn năm</h3>
+          <p>Từ năm 1010, khi vua Lý Thái Tổ dời đô về Thăng Long, vùng đất này gắn liền với nhiều tên gọi như Đông Đô, Đông Kinh, Bắc Thành trước khi mang tên Hà Nội từ năm 1831.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon">貳</span>
+          <h3>Di sản phong phú</h3>
+          <p>Kho tàng di sản đồ sộ với Hoàng thành Thăng Long là Di sản văn hóa thế giới, cùng các loại hình nghệ thuật truyền thống như ca trù, hát xẩm, múa rối nước.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__icon">叁</span>
+          <h3>Làng nghề và nhịp sống</h3>
+          <p>Quanh khu vực nội đô là các làng nghề lâu đời như gốm Bát Tràng hay lụa Vạn Phúc, tạo nên nét văn hóa thủ công đặc trưng.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== UNESCO ========== -->
+  <section class="section section--dark" id="unesco">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow eyebrow--gold">Chương II</p>
+        <h2>Di sản văn hóa thế giới &amp; danh hiệu UNESCO</h2>
+      </header>
+      <div class="grid grid--2">
+        <article class="feature reveal">
+          <span class="feature__tag">Di sản văn hóa thế giới</span>
+          <h3>Hoàng thành Thăng Long</h3>
+          <p>Gắn liền với lịch sử kinh thành hơn 13 thế kỷ.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="feature__tag">Di sản tư liệu thế giới</span>
+          <h3>Văn Miếu – Quốc Tử Giám</h3>
+          <p>Trường đại học đầu tiên của Việt Nam, với 82 bia tiến sĩ được ghi danh di sản tư liệu thế giới.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="feature__tag">Di sản phi vật thể</span>
+          <h3>Ca trù · Hội Gióng · Kéo co · Thờ Mẫu Tam phủ</h3>
+          <p>Bốn di sản văn hóa phi vật thể được UNESCO ghi danh, gắn với đời sống tinh thần của người Hà Nội.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="feature__tag">Thành phố Sáng tạo · 2019</span>
+          <h3>Sáng tạo &amp; làng nghề</h3>
+          <p>Hà Nội là Thành phố Sáng tạo UNESCO (2019); Bát Tràng và Vạn Phúc gia nhập mạng lưới thủ công sáng tạo thế giới.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DI TÍCH ========== -->
+  <section class="section" id="di-tich">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Chương III</p>
+        <h2>Di tích &amp; không gian văn hóa tiêu biểu</h2>
+      </header>
+      <div class="places">
+        <article class="place reveal">
+          <div class="place__num">01</div>
+          <div>
+            <h3>Thành Cổ Loa</h3>
+            <p>Di tích lịch sử – kiến trúc cổ từ thời An Dương Vương.</p>
+          </div>
+        </article>
+        <article class="place reveal">
+          <div class="place__num">02</div>
+          <div>
+            <h3>Chùa Một Cột &amp; Chùa Trấn Quốc</h3>
+            <p>Những ngôi chùa mang dấu ấn kiến trúc và tín ngưỡng lâu đời.</p>
+          </div>
+        </article>
+        <article class="place reveal">
+          <div class="place__num">03</div>
+          <div>
+            <h3>Khu phố cổ &amp; Đền Ngọc Sơn</h3>
+            <p>Không gian đô thị, lễ hội và đời sống truyền thống đặc trưng giữa trung tâm thành phố.</p>
+          </div>
+        </article>
+        <article class="place reveal">
+          <div class="place__num">04</div>
+          <div>
+            <h3>Làng cổ Đường Lâm</h3>
+            <p>Lưu giữ kiến trúc nhà đá ong và nếp sống truyền thống vùng xứ Đoài.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PHI VẬT THỂ ========== -->
+  <section class="section section--paper" id="phi-vat-the">
+    <div class="container intangible reveal">
+      <div class="intangible__count">
+        <span data-count="65">65</span>
+        <small>di sản văn hóa phi vật thể quốc gia</small>
+      </div>
+      <div>
+        <p class="eyebrow">Chương IV</p>
+        <h2>Di sản văn hóa phi vật thể quốc gia</h2>
+        <p>Gần đây, danh mục được bổ sung thêm nhiều di sản mới:</p>
+        <ul class="chips">
+          <li>Hội Giá</li>
+          <li>Lễ hội đền Sóc làng Xuân Tảo</li>
+          <li>Nghề làm giò chả Ước Lễ</li>
+          <li>Hát trống quân ở Phúc Lâm</li>
+          <li>Tri thức nuôi, chế biến vịt Vân Đình</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ĐẶC SẢN ========== -->
+  <section class="section" id="dac-san">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow">Chương V</p>
+        <h2>Đặc sản của Hà Nội</h2>
+        <p class="section__sub">Hai nhóm chính: các món ăn thưởng thức tại chỗ đậm đà hương vị truyền thống, và những thức quà mang về tinh tế.</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="an">Món ăn nổi tiếng</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="qua">Đặc sản làm quà</button>
+      </div>
+
+      <div class="tab-panel is-active" data-panel="an">
+        <div class="grid grid--4">
+          <article class="dish"><h4>Món nước &amp; bún</h4><p class="dish__items">Phở · Bún chả · Bún thang · Bún ốc</p><p>Những món trứ danh mang đậm hồn vị Thủ đô.</p></article>
+          <article class="dish"><h4>Món mặn đặc trưng</h4><p class="dish__items">Chả cá Lã Vọng · Bún đậu mắm tôm · Bánh cuốn Thanh Trì</p><p>Dễ ăn và rất được ưa chuộng.</p></article>
+          <article class="dish"><h4>Sáng &amp; xế</h4><p class="dish__items">Xôi xéo · Xôi khúc · Bánh giò · Chả rươi</p><p>Lý tưởng cho bữa sáng, bữa xế hoặc món ngon theo mùa.</p></article>
+          <article class="dish"><h4>Đồ uống &amp; tráng miệng</h4><p class="dish__items">Cà phê trứng · Kem Tràng Tiền · Chè cốm · Chè sen</p><p>Hương vị quen thuộc của người Hà Nội.</p></article>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-panel="qua" hidden>
+        <div class="grid grid--3">
+          <article class="dish"><h4>Bánh kẹo truyền thống</h4><p class="dish__items">Cốm làng Vòng · Bánh cốm · Bánh chả · Chè lam · Kẹo lạc</p><p>Dễ bảo quản và mang đi xa.</p></article>
+          <article class="dish"><h4>Quà biếu thanh tao</h4><p class="dish__items">Ô mai · Mứt sen trần · Trà sen Tây Hồ · Sấu ngâm</p><p>Mang nét thanh tao, đặc trưng của Hà Nội.</p></article>
+          <article class="dish"><h4>Từ làng nghề</h4><p class="dish__items">Giò chả Ước Lễ · Nem Phùng</p><p>Món ngon nổi tiếng từ các làng nghề truyền thống.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KẾT ========== -->
+  <section class="closing">
+    <div class="container closing__inner reveal">
+      <span class="closing__mark">“</span>
+      <blockquote>
+        Trải qua hơn một thiên niên kỷ, Hà Nội vẫn giữ trọn nét hào hoa, thanh lịch và chiều sâu văn hiến,
+        đồng thời không ngừng đổi mới để vươn mình mạnh mẽ. Từng góc phố, hàng cây hay con ngõ nhỏ đều mang ký ức xưa
+        hòa cùng nhịp sống hiện đại — điểm tựa bình yên và niềm tự hào của người dân cả nước.
+      </blockquote>
+      <a href="#top" class="btn btn--light">Về đầu trang ↑</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="brand"><span class="brand__seal">河</span><span class="brand__text">Hà Nội</span></span>
+      <p>Thủ đô ngàn năm văn hiến · Thăng Long 1010</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
